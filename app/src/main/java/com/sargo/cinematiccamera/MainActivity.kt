@@ -122,7 +122,7 @@ class MainActivity : AppCompatActivity() {
                     .setQualitySelector(
                         QualitySelector.from(
                             Quality.FHD,
-                            QualitySelector.FALLBACK_STRATEGY_HIGHER_QUALITY
+                            FallbackStrategy.lowerQualityOrHigherThan(Quality.FHD)
                         )
                     ).build()
 
